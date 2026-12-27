@@ -34,6 +34,19 @@ These are self-reported estimates for my own work. They cover individual tasks, 
 | Support Sidekick | [Follow-up Assistance](https://github.com/rayyaniac/ai-support-workflow-portfolio#3-follow-up-assistance) |
 | [Case Documentation](https://github.com/rayyaniac/ai-support-workflow-portfolio#case-documentation) | Call transcript to issue, troubleshooting and resolution notes |
 
-### Individual reporting
+### Individual Support Performance Analytics
 
-I also built a separate [scheduled Salesforce report](https://github.com/rayyaniac/ai-support-workflow-portfolio#individual-support-performance-analytics) to compare my own monthly and financial year-to-date metrics.
+I designed a scheduled Salesforce reporting workflow that automatically consolidates individual support performance into a comprehensive HTML dashboard.
+
+- **Case Productivity** — Daily and monthly case closure trends.
+- **Knowledge Management** — Article attachment coverage and missing articles.
+- **First Contact Resolution (FCR)** — Monthly and financial year-to-date performance.
+- **Quality Management (QMS)** — Quality scores and scorecard comparisons.
+- **Customer Satisfaction (CSAT)** — Survey volumes and satisfaction trends.
+- **Exception Monitoring** — Identifies cases and quality scores requiring attention.
+
+The workflow reduces manual reporting effort, improves performance visibility and supports data-driven continuous improvement.
+
+[View Dashboard Preview](https://github.com/rayyaniac/ai-support-workflow-portfolio/blob/main/assets/Dashboard-Preview.png) · [Download HTML Dashboard](https://github.com/rayyaniac/ai-support-workflow-portfolio/blob/main/Individual-Support-Performance.html) · [Read the full analytics overview](https://github.com/rayyaniac/ai-support-workflow-portfolio#individual-support-performance-analytics)
+
+*The public demonstration uses entirely fictional data to protect company and customer confidentiality.*
