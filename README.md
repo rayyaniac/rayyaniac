@@ -23,7 +23,7 @@ These are self-reported estimates for my own work. They cover individual tasks, 
 
 ### Explore the case studies
 
-- **[L1 Support Sidekick](https://github.com/rayyaniac/ai-support-workflow-portfolio#l1-support-sidekick)** separates findings from possible causes and helps draft follow-ups.
+- **[Support Sidekick](https://github.com/rayyaniac/ai-support-workflow-portfolio#support-sidekick)** separates findings from possible causes and helps draft follow-ups.
 - **[Case Documentation](https://github.com/rayyaniac/ai-support-workflow-portfolio#case-documentation)** turns interaction notes into a structured draft for review.
 - **[Live Call Assist](https://github.com/rayyaniac/ai-support-workflow-portfolio#live-call-assist)** helps me choose the next question while a customer is on the phone.
 - **[Individual Support Performance Analytics](https://github.com/rayyaniac/ai-support-workflow-portfolio#individual-support-performance-analytics)** summarizes my own monthly and financial year-to-date Salesforce metrics on a schedule.
