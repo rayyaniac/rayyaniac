@@ -10,7 +10,7 @@ I have 2+ years of experience supporting US medical practices with electronic he
 
 I built **two Claude Skills covering four support workflows**. Support Sidekick handles live troubleshooting, in-depth research and follow-up preparation. Case Documentation turns a pasted call transcript into structured notes for review.
 
-[Read the two-page demonstration guide (PDF)](https://github.com/rayyaniac/ai-support-workflow-portfolio/blob/main/Support-Sidekick-Demonstration-Guide.pdf)
+[Read the eight-page guide · The missing appointment (PDF)](https://github.com/rayyaniac/ai-support-workflow-portfolio/blob/main/Support-Sidekick-Demonstration-Guide.pdf)
 
 **10 teammates adopted my AI-assisted workflows.**
 
