@@ -2,27 +2,28 @@
 
 **Healthcare IT | Application & Product Support | Customer Success | AI Workflow Automation**
 
-I have 2+ years of experience in EHR application and product support, technical troubleshooting, Salesforce case management, clinical workflows and client communication. I am interested in using AI and structured workflows to improve troubleshooting, documentation and customer support processes.
+Bengaluru, India · [LinkedIn](https://www.linkedin.com/in/mohammed-rayyan-323b46456/) · [View my portfolio](https://github.com/rayyaniac/ai-support-workflow-portfolio)
 
-## Featured projects
+I have 2+ years of experience supporting US medical practices with electronic health record (EHR) software. I investigate software issues, reproduce problems in clinical workflows and manage cases in Salesforce.
 
-### [AI-Powered Support & Workflow Automation Suite](https://github.com/rayyaniac/ai-support-workflow-portfolio)
+## [AI-Powered Support & Workflow Automation Suite](https://github.com/rayyaniac/ai-support-workflow-portfolio)
 
-A portfolio of four complementary projects covering the support lifecycle:
+I built two Claude Skills and a live call assistance workflow to help me investigate issues, document cases and prepare follow-ups. **10 teammates adopted my AI-assisted workflows.**
 
-- **L1 Support Sidekick:** AI-assisted technical research, findings, resolution guidance and follow-up preparation.
-- **Case Documentation:** AI-assisted structured case documentation and summarization.
-- **Live Call Assist:** Real-time AI assistance for quick troubleshooting guidance.
-- **Individual Support Performance Analytics:** Scheduled reporting of the user’s own Salesforce metrics for the month and financial year to date.
+### My estimated time per task
 
-## Professional skills
+| Task | Before | With AI assistance |
+| --- | ---: | ---: |
+| Deep case research | 30 min | 3–4 min |
+| Case documentation | 3–4 min | Within 1 min |
+| Live troubleshooting assistance | 3 min | Within 1 min |
+| Follow-up preparation | 4 min | Within 1 min |
 
-- Healthcare IT and EHR application support
-- Technical troubleshooting and clinical workflows
-- Salesforce case management and performance reporting
-- AI-assisted workflows and process improvement
-- Customer communication and customer success fundamentals
+These are self-reported estimates for my own work. They cover individual tasks, excluding the rest of the call or case lifecycle.
 
-## Portfolio note
+### Explore the case studies
 
-This portfolio describes projects for professional review. Underlying tools, proprietary configurations, private source code and confidential employer information are not distributed.
+- **[L1 Support Sidekick](https://github.com/rayyaniac/ai-support-workflow-portfolio#l1-support-sidekick)** separates findings from possible causes and helps draft follow-ups.
+- **[Case Documentation](https://github.com/rayyaniac/ai-support-workflow-portfolio#case-documentation)** turns interaction notes into a structured draft for review.
+- **[Live Call Assist](https://github.com/rayyaniac/ai-support-workflow-portfolio#live-call-assist)** helps me choose the next question while a customer is on the phone.
+- **[Individual Support Performance Analytics](https://github.com/rayyaniac/ai-support-workflow-portfolio#individual-support-performance-analytics)** summarizes my own monthly and financial year-to-date Salesforce metrics on a schedule.
