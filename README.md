@@ -6,14 +6,14 @@ I have 2+ years of experience in EHR application and product support, technical 
 
 ## Featured projects
 
-### AI-Powered Support & Workflow Automation Suite
+### [AI-Powered Support & Workflow Automation Suite](https://github.com/rayyaniac/ai-support-workflow-portfolio)
 
 A portfolio of four complementary projects covering the support lifecycle:
 
 - **L1 Support Sidekick:** AI-assisted technical research, findings, resolution guidance and follow-up preparation.
 - **Case Documentation:** AI-assisted structured case documentation and summarization.
 - **Live Call Assist:** Real-time AI assistance for quick troubleshooting guidance.
-- **Support Performance Analytics:** Scheduled Salesforce KPI reporting for monthly and financial year-to-date periods.
+- **Individual Support Performance Analytics:** Scheduled reporting of the user’s own Salesforce metrics for the month and financial year to date.
 
 ## Professional skills
 
