@@ -8,7 +8,11 @@ I have 2+ years of experience supporting US medical practices with electronic he
 
 ## [AI-Powered Support & Workflow Automation Suite](https://github.com/rayyaniac/ai-support-workflow-portfolio)
 
-I built two Claude Skills and a live call assistance workflow to help me investigate issues, document cases and prepare follow-ups. **10 teammates adopted my AI-assisted workflows.**
+I built **two Claude Skills covering four support workflows**. Support Sidekick handles live troubleshooting, in-depth research and follow-up preparation. Case Documentation turns a pasted call transcript into structured notes for review.
+
+[Read the two-page demonstration guide (PDF)](https://github.com/rayyaniac/ai-support-workflow-portfolio/blob/main/Support-Sidekick-Demonstration-Guide.pdf)
+
+**10 teammates adopted my AI-assisted workflows.**
 
 ### My estimated time per task
 
@@ -21,9 +25,15 @@ I built two Claude Skills and a live call assistance workflow to help me investi
 
 These are self-reported estimates for my own work. They cover individual tasks, excluding the rest of the call or case lifecycle.
 
-### Explore the case studies
+### Four support workflows
 
-- **[Support Sidekick](https://github.com/rayyaniac/ai-support-workflow-portfolio#support-sidekick)** separates findings from possible causes and helps draft follow-ups.
-- **[Case Documentation](https://github.com/rayyaniac/ai-support-workflow-portfolio#case-documentation)** turns interaction notes into a structured draft for review.
-- **[Live Call Assist](https://github.com/rayyaniac/ai-support-workflow-portfolio#live-call-assist)** helps me choose the next question while a customer is on the phone.
-- **[Individual Support Performance Analytics](https://github.com/rayyaniac/ai-support-workflow-portfolio#individual-support-performance-analytics)** summarizes my own monthly and financial year-to-date Salesforce metrics on a schedule.
+| Claude Skill | Workflow |
+| --- | --- |
+| [Support Sidekick](https://github.com/rayyaniac/ai-support-workflow-portfolio#support-sidekick) | [Live Call Quick Fix](https://github.com/rayyaniac/ai-support-workflow-portfolio#1-live-call-quick-fix) |
+| Support Sidekick | [Case Deep Dive](https://github.com/rayyaniac/ai-support-workflow-portfolio#2-case-deep-dive) |
+| Support Sidekick | [Follow-up Assistance](https://github.com/rayyaniac/ai-support-workflow-portfolio#3-follow-up-assistance) |
+| [Case Documentation](https://github.com/rayyaniac/ai-support-workflow-portfolio#case-documentation) | Call transcript to issue, troubleshooting and resolution notes |
+
+### Individual reporting
+
+I also built a separate [scheduled Salesforce report](https://github.com/rayyaniac/ai-support-workflow-portfolio#individual-support-performance-analytics) to compare my own monthly and financial year-to-date metrics.
