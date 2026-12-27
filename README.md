@@ -10,11 +10,15 @@ I have 2+ years of experience supporting US medical practices with electronic he
 
 I built **two Claude Skills covering four support workflows**. Support Sidekick handles live troubleshooting, in-depth research and follow-up preparation. Case Documentation turns a pasted call transcript into structured notes for review.
 
+### Demonstration Guide
+
 [Read the eight-page guide · The missing appointment (PDF)](https://github.com/rayyaniac/ai-support-workflow-portfolio/blob/main/Support-Sidekick-Demonstration-Guide.pdf)
 
 **10 teammates adopted my AI-assisted workflows.**
 
-### My estimated time per task
+### Measurable Business Impact
+
+My estimated time per task:
 
 | Task | Before | With AI assistance |
 | --- | ---: | ---: |
@@ -25,7 +29,7 @@ I built **two Claude Skills covering four support workflows**. Support Sidekick 
 
 These are self-reported estimates for my own work. They cover individual tasks, excluding the rest of the call or case lifecycle.
 
-### Four support workflows
+### Four Support Workflows
 
 | Claude Skill | Workflow |
 | --- | --- |
@@ -34,9 +38,13 @@ These are self-reported estimates for my own work. They cover individual tasks, 
 | Support Sidekick | [Follow-up Assistance](https://github.com/rayyaniac/ai-support-workflow-portfolio#3-follow-up-assistance) |
 | [Case Documentation](https://github.com/rayyaniac/ai-support-workflow-portfolio#case-documentation) | Call transcript to issue, troubleshooting and resolution notes |
 
-### Individual Support Performance Analytics
+## Individual Support Performance Analytics
+
+### Overview
 
 I designed a scheduled Salesforce reporting workflow that automatically consolidates individual support performance into a comprehensive HTML dashboard.
+
+### Six Analytical Modules
 
 - **Case Productivity** — Daily and monthly case closure trends.
 - **Knowledge Management** — Article attachment coverage and missing articles.
@@ -46,6 +54,8 @@ I designed a scheduled Salesforce reporting workflow that automatically consolid
 - **Exception Monitoring** — Identifies cases and quality scores requiring attention.
 
 The workflow reduces manual reporting effort, improves performance visibility and supports data-driven continuous improvement.
+
+### Dashboard Demonstration
 
 [View Dashboard Preview](https://github.com/rayyaniac/ai-support-workflow-portfolio/blob/main/assets/Dashboard-Preview.png) · [Download HTML Dashboard](https://github.com/rayyaniac/ai-support-workflow-portfolio/blob/main/Individual-Support-Performance.html) · [Read the full analytics overview](https://github.com/rayyaniac/ai-support-workflow-portfolio#individual-support-performance-analytics)
 
