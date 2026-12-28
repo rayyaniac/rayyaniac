@@ -4,7 +4,15 @@
 
 Bengaluru, India · [LinkedIn](https://www.linkedin.com/in/mohammed-rayyan-323b46456/) · [View my portfolio](https://github.com/rayyaniac/ai-support-workflow-portfolio)
 
-I have 2+ years of experience supporting US medical practices with electronic health record (EHR) software. I investigate software issues, reproduce problems in clinical workflows and manage cases in Salesforce.
+About Me
+
+I'm a Healthcare IT and SaaS professional with over 2 years of experience in application and product support, specialising in EHR systems, clinical workflows, technical troubleshooting and customer experience.
+
+Currently working as an Associate Customer Advisor at Greenway Health, I combine domain expertise, analytical thinking and AI-driven innovation to solve complex software challenges and improve operational efficiency.
+
+My interests extend beyond traditional support into AI workflow automation, performance analytics, customer success and continuous process improvement. I focus on transforming everyday operational challenges into practical, scalable solutions that deliver measurable business value.
+
+This portfolio showcases my hands-on initiatives, practical demonstrations and the measurable impact of applying AI and automation to real-world business operations.
 
 ## [AI-Powered Support & Workflow Automation Suite](https://github.com/rayyaniac/ai-support-workflow-portfolio)
 
