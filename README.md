@@ -1,4 +1,4 @@
-# Mohammed Rayyan T
+# Mohammed Rayyan 
 
 **Healthcare IT | Application & Product Support | Customer Success | AI Workflow Automation**
 
